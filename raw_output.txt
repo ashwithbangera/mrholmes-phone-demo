@@ -1,0 +1,90 @@
+[H[2J[3J[97m---------------------------------------------------------------------
+[97m|			    MR.HOLMES				    |
+[32m|     ,_                                                            |
+|   ,'  `\,_        ______________________________________________  |
+|   |_,-'_)        / I know, my dear Watson,                     |  |
+|   /##c '\  (    /  that you share my love of all               |  |
+|   ' |'  -{.  ) /   that is bizarre and outside the conventions |  |
+|   /\__-' \[]   |   and humdrum routine of daily life.          |  |
+|   /`-_`\       |_______________________________________________|  |
+|   '     \                                                         |
+|                                                                   |
+[97m| A COMPLETE OSINT TOOL:)      [41mCODED BY LUCKSI[0m[97m                      |
+|                                                                   |
+[97m|[+][32mVERSION:T.G.D-1.0.4[97m			CURRENT-DATE: [32m20/10/2025[97m    |
+[0;93m|Instagram:lucks_022 [97m			DATE-FORMAT: [32mEUROPE         |[0;93m          
+|Email:lukege287@gmail.com[97m		CLI-LANGUAGE: [32mENGLISH[0;93m       |
+|GitHub:Lucksi                                                      |
+|Twitter:@Lucksi_22                                                 |
+|Linkedin:https://www.linkedin.com/in/Lucksi                        |
+[97m---------------------------------------------------------------------
+[32m[INSERT AN OPTION 'PRESS 0 TO REFRESH THE QUOTE']
+[97m(1)SOCIAL-ACCOUNT-OSINT		(2)PHONE-NUMBER-OSINT		(11)ENCODING/DECODING
+(3)DOMAIN/IP-OSINT		(4)CONFIGURATION		(12)PDF-GRAPH CONVERTER
+(5)DATABASE(GUI)		(6)UPDATE			(13)FILE-TRANSFER
+(7)PORT-SCANNER			(8)E-MAIL			(14)SESSION-OPTIONS
+(9)DORKS-GENERATOR		(10)PEOPLE-OSINT		(15)EXIT
+[32m
+[#MR.HOLMES#][97m-->[94m
+[+][97mINSERT THE PHONE NUMBER WITHOUT(+)[32m
+
+[#MR.HOLMES#][97m-->[H[2J[3J[32m    ____  __  ______  _   ________     ____  _____ _____   ________
+   / __ \/ / / / __ \/ | / / ____/    / __ \/ ___//  _/ | / /_  __/
+  / /_/ / /_/ / / / /  |/ / __/______/ / / /\__ \ / //  |/ / / /
+ / ____/ __  / /_/ / /|  / /__/_____/ /_/ /___/ // // /|  / / /
+/_/   /_/ /_/\____/_/ |_/_____/     \____//____/___/_/ |_/ /_/
+
+[94m
+[I][97mINFO:[[32mTHIS MODULE ALLOWS YOU TO SEARCH INFORMATION ABOUT A PHONE NUMBERS SUCH AS CARRIER[97m]
+[94m
+[I][97mDATE-FORMAT:[[32mEU:DD/MM/YYYY[97m]
+[94m
+[I][97mDELETING OLD +91 9740228429.txt
+[32m
+[+][97mSCANNING NUMBER: +91 9740228429...
+[94m
+[I][97mTHIS IS PROBABLY A REAL PHONE NUMBER
+[0;93m
+[v][97mINTERNATIONAL NUMBER: +91 97402 28429
+[0;93m[v][97mLOCAL NUMBER: 9740228429
+[0;93m[v][97mCOUNTRY PREFIX: +91
+[0;93m[v][97mCOUNTRY CODE: IN
+[0;93m[v][97mCOUNTRY: India
+[0;93m[v][97mAREA/ZONE: India
+[0;93m[v][97mCARRIER/ISP: Airtel
+[0;93m[v][97mTIMEZONE N°1: Asia/Calcutta
+[0;93m
+[v][97mAREA FOUND
+[32m
+[+][97mCHECKING NUMBER +91 9740228429 APPROXIMATE GEOLOCATION
+[0;93m[v][97mLATITUDE:[32m 22.3511148
+[0;93m[v][97mLONGITUDE:[32m 78.6677428
+[0;93m[v][97mGOOGLE MAPS LINK: https://www.google.it/maps/place/22.3511148,78.6677428
+[94m[I][97mMAP SAVED ON: GUI/Reports/Phone/+91 9740228429/Area_GeoLocation.html
+[0;93m
+[v][97mTIMEZONE FOUND
+[32m
+[+][97mCHECKING NUMBER +91 9740228429 APPROXIMATE GEOLOCATION
+[0;93m[v][97mLATITUDE:[32m 22.5726459
+[0;93m[v][97mLONGITUDE:[32m 88.3638953
+[0;93m[v][97mGOOGLE MAPS LINK: https://www.google.it/maps/place/22.5726459,88.3638953
+[94m[I][97mMAP SAVED ON: GUI/Reports/Phone/+91 9740228429/Zone_GeoLocation.html
+[32m
+[+][97mCHECKING THE AFFIDABILITY OF THE NUMBER
+[0;93m
+[v][97mTHIS NUMBER EXIST OR IS A VOIP NUMBER
+[32m
+[+][97mFORMATTING PHONE NUMBER...
+[0;93m[v][97mINTERNATIONAL-FORMAT: +91 97402 28429
+[0;93m[v][97mRFC3966-FORMAT: (+91)97402-28429
+[0;93m[v][97mLOCAL-FORMAT: 97402-28429
+[0;93m[v][97mLOCAL-FORMAT(2): 09740228429
+[0;93m[v][97mLOCAL-FORMAT(3): 974228429
+[0;93m
+[+][97mPHONE NUMBER COUNTRY:UNDEFINED
+[32m
+[+][97mSEARCHING PHONE NUMBER +91 9740228429 ON DIFFERENT SITES
+[94m
+[?][97mWOULD YOU LIKE TO USE A PROXY 'IT MAY CAUSE SOME PROBLEMS AND THE PROCESS WILL SLOW DOWN'(1)YES(2)NO
+
+[32m[#MR.HOLMES#][97m-->
